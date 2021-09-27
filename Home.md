@@ -1,0 +1,2 @@
+# how to make a free blog with wordpress
+ you need to head over to the www.wordpress.com website to start your blogging journey. once you do that, follow these steps to create a new blog and start writing.
